@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+}
+
+/* NAVBAR */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 15px 60px;
+  background: rgba(15, 23, 42, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+header a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(-45deg, #3b82f6, #06b6d4, #9333ea, #2563eb);
+  background-size: 400% 400%;
+  animation: gradient 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-glass {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.hero span {
+  color: #fde047;
+}
+
+.hero-btns {
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 12px 25px;
+  margin: 6px;
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+.outline {
+  background: transparent;
+  border: 2px solid #fff;
+}
+
+/* SECTIONS */
+.section {
+  padding: 100px 60px;
+  text-align: center;
+  color: #e5e7eb;
+}
+
+.gray {
+  background: #020617;
+}
+
+/* PROJECTS */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  width: 280px;
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+}
+
+.card span {
+  display: block;
+  margin-top: 10px;
+  color: #38bdf8;
+}
+
+/* REVIEWS */
+.review-box {
+  max-width: 500px;
+  margin: auto;
+  background: rgba(255,255,255,0.08);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.review-box h4 {
+  margin-top: 15px;
+  color: #38bdf8;
+}
+
+/* ANIMATION */
+.hidden {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 15px;
+}
+
+/* SKILLS PROGRESS */
+.skill-box {
+  max-width: 600px;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.skill {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.skill span {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.progress {
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #38bdf8, #9333ea);
+  border-radius: 20px;
+  transition: width 1.8s ease-in-out;
+}
+
+/* CLICKABLE CONTACT ITEMS */
+.contact-item {
+  font-size: 18px;
+  margin: 15px 0;
+  cursor: pointer;
+  display: inline-block;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.contact-item span {
+  text-decoration: underline;
+}
+
+.contact-item:hover {
+  color: #38bdf8;
+}
+
+.contact-item.active {
+  transform: scale(0.95);
+  color: #22c55e;
+}
+/* CONTACT SECTION */
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px 0 40px;
+  flex-wrap: wrap;
+}
+
+.contact-item {
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.contact-item span {
+  text-decoration: underline;
+}
+
+.contact-item:hover {
+  color: #38bdf8;
+}
+
+.contact-item.active {
+  transform: scale(0.95);
+  color: #22c55e;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact-form button {
+  align-self: center;
+  margin-top: 10px;
+}
+
+#form-msg {
+  text-align: center;
+  font-size: 14px;
+}
